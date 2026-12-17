@@ -50,7 +50,7 @@ Parameters:
 
 Example call ([test](tests/install_note_maker/test_install.py)):
 ```txt
-install_gui(root, name="Note-Maker", icon_path="icon.ico", app_license="GPLv3.0", readme=readme, description=description, git_path="https://github.com/CoolGuy158-Git/Note-Maker", app_version="1.0.0", obliterate_root=True)
+install_gui(root, name="Note-Maker", icon_path="icon.ico", app_license="GPLv3.0", readme=readme, description=description, git_path="https://github.com/CoolGuy158-Git/Note-Maker/archive/refs/tags/v1.0.0.zip", app_version="1.0.0", obliterate_root=True)
 ```
 
 ---
