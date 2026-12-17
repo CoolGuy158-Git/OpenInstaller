@@ -2,49 +2,54 @@ from main import install_gui
 import tkinter as tk
 
 readme = """
-Note Maker
-Yet Another Note Maker App
+# Note Maker
+<small>Yet Another Note Maker App</small>
 
-For the casual users
+![NoteMaker Image](assets/pictures/Banner.png)
+---
 
-What is Note Maker
+## For the casual users
+
+### What is Note Maker
 
 Very generic name I know,
 
-But note maker is FAR from generic!
+But note maker is <strong>FAR</strong> from generic!
 
-It employs a state of the art heuristic technology,
-this means, no AI was implemented in the making of your notes,
-no giant LLM feeding off your teacher's .txt, just python,
+It employs a <strong>state of the art</strong> heuristic technology,
+this means, <strong>no AI</strong> was implemented in the making of your notes,
+no giant <strong>LLM feeding</strong> off your teacher's .txt, just python, 
 and a bunch of conditionals.
 
-Why you should try it
+### Why you should try it
 
 Are you a privacy conscious student?
 
 Do you wonder what those big tech are doing to the notes I sent them?
 
-If so you're in luck! As I have said a billion times,
-Note Maker uses NO AI!!!
+If so you're in luck! As I have said a billion times, 
+<strong>Note Maker uses NO AI!!!</strong>
 
-Simply paste in your notes, and it outputs bullets...
+Simply paste in your notes, and it <strong>outputs bullets</strong>...
 Bullets as in like the notes bullets ifykyk,
 And even categorizes it into subjects, using state of the art
-800+ LINES PYTHON LIST!!!
+<strong>800+ LINES PYTHON LIST!!!</strong>
 
 So what are you waiting for?
 
 Don't fail miserably,
 
-Fail fashionably with Note Maker, TODAY!
+Fail fashionably with Note Maker, <strong>TODAY!</strong>
 
-Donate
+### Donate
 
-Buy me a coffee to fuel my study sesh!
+Buy me a [coffee](https://ko-fi.com/coolguy158) to fuel my study sesh! 
 
-For developers
+---
 
-What
+## For developers
+
+### What
 
 Note Maker is heuristic based Note tool,
 
@@ -56,8 +61,9 @@ It also identifies key-words (see: core/subject_class.nm)
 
 And uses that as the title.
 
-Example
+### Example
 
+```txt
 "The mitochondria is the powerhouse of the cell, it is involved
 in cellular respiration the process of generating ATP, ATP is
 the molecules cells use to store energy."
@@ -69,45 +75,44 @@ biology
 -mitochondria : the mitochondria is the powerhouse of the cell
 -cellular respiration : it is involved in cellular respiration the process of generating atp
 -atp : atp is the molecules cells use to store energy
+```
 
 (Note: This is assuming you kept all the default formatting settings, see: core/settings.nm)
 
-Contributions
+### Contributions
 
-Contributions are HIGHLY appreciated.
+Contributions are <strong>HIGHLY</strong> appreciated.
 
 Bug reports, PR, anything is great!
 
 What you can contribute:
 
-Improve the GUI
-Add more nouns
-Add more subject class
-Fix bugs
-Add more themes
+- [ ] Improve the GUI
+- [ ] Add more nouns
+- [ ] Add more subject class
+- [ ] Fix bugs
+- [ ] Add more themes
 
-Credits
+### Credits
 
-Creator: CoolGuy158
+---
 
-Buy me a coffee so I can study: Kofi
+<p><strong>Creator: </strong><a href="https://github.com/CoolGuy158-Git">CoolGuy158</a></p>
+<p><strong>Buy me a coffee so I can study: </strong><a href="https://ko-fi.com/coolguy158">Kofi</a></p>
+<p><strong>Share it to others: </strong><a href="https://coolguy158.itch.io/note-maker">Itch</a></p>
+<p><strong>Themes: </strong><a href="https://github.com/a13xe/CTkThemesPack">CTkThemesPack</a></p>
 
-Share it to others: Itch
+### Notes
 
-Themes: CTkThemesPack
+---
 
-Notes
-
-Click enter twice to submit your pasted thing
-
-The terminal may appear during run, don't be afraid of it, it's just being transparent.
-
-To change appearance and other options, go to core/settings.nm
-
-When making notes for text that aren't in the field of science or math, toggle False "remove_nonspecific" in settings.
+- Click enter twice to submit your pasted thing
+- The terminal may appear during run, don't be afraid of it, it's just being transparent.
+- To change appearance and other options, go to ```core/settings.nm```
+- When making notes for text that aren't in the field of science or math, toggle False "remove_nonspecific" in settings.
 """
 description = "Note Maker is a privacy-focused note-making tool that uses Python-based heuristics, not AI, to turn your notes into organized bullet points. It also automatically categorizes notes by subject using predefined word lists and conditional logic."
 root = tk.Tk()
 root.withdraw()
-install_gui(root, name="Note-Maker", icon_path="icon.ico", app_license="GPLv3.0", readme=readme, description=description, git_path="https://github.com/CoolGuy158-Git/Note-Maker", app_version="1.0.0", obliterate_root=True)
+install_gui(root, name="Note-Maker", icon_path="icon.ico", app_license="GPLv3.0", readme=readme, description=description, git_path="https://github.com/CoolGuy158-Git/Note-Maker/archive/refs/tags/v1.0.0.zip", app_version="1.0.0", obliterate_root=True)
 root.mainloop()

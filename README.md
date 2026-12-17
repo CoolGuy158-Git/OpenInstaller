@@ -39,8 +39,8 @@ Parameters:
 :param icon_path: Path to your .ico file
 :param description: Description of your app, preferably 2-3 sentences
 :param app_license: Program's license (Simply put something like 'GPLv3.0' not the entire description of the license)
-:param readme: Can be as long as you want idc, I decided to place README instead of TOS cuz yk, it's meant for opensource programs, it doesn't support markdown only pure text
-:param git_path: URL to your git repository
+:param readme: Can be as long as you want idc, I decided to place README instead of TOS cuz yk, it's meant for opensource programs
+:param git_path: URL to your git repository/release file
 :param app_version: Version of your app eg '1.0.0'
 :param run_at_start: Set to True or False if you want the program to run at start NOTE: You have to somehow find out where the user saved it, and launch it from there
 :param run_command: Command to run your app
@@ -57,10 +57,11 @@ install_gui(root, name="Note-Maker", icon_path="icon.ico", app_license="GPLv3.0"
 
 ## TODO (You can contribute these also!!!)
 
+
 - [ ] **EASY** Add cute mascots or smth
-- [ ] **MEDIUM** Support markdown when showing the README
+- [x] **MEDIUM** Support markdown when showing the README
 - [ ] **MEDIUM** Add customizations (e.g. themes, opacity, etc.)
-- [ ] **HARD** Add support to Releases (Like GitHub releases zip etc.)
+- [x] **HARD** Add support to Releases (Like GitHub releases zip etc.)
 - [ ] **HARD** If user doesn't have Git... Install it (We have to assume user doesn't have WinGet and chocolatey also... Because I don't, and what about Linux users???)
 
 ---
